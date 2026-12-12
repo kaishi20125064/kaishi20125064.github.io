@@ -1,0 +1,360 @@
+:root {
+  --primary: #0f4c81;
+  --accent: #0284c7;
+  --bg: #f1f5f9;
+  --card-bg: #ffffff;
+  --text: #1e293b;
+  --muted: #64748b;
+  --border: #e2e8f0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.75;
+}
+
+.container {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* トップヘッダー */
+.hero {
+  background: linear-gradient(135deg, #0f172a 0%, #0f4c81 55%, #0284c7 100%);
+  color: #ffffff;
+  padding: 56px 0;
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+/* サブページヘッダー */
+.sub-hero {
+  background: linear-gradient(135deg, #0f172a 0%, #0f4c81 70%, #0284c7 100%);
+  color: #ffffff;
+  padding: 36px 0 44px;
+  margin-bottom: 32px;
+}
+
+.back-link {
+  display: inline-block;
+  color: #bae6fd;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.emblem-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.emblem-img,
+.emblem-fallback {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  background-color: #ffffff;
+}
+
+.emblem-img {
+  object-fit: cover;
+}
+
+.emblem-fallback {
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.university-tag {
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #7dd3fc;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.hero h1,
+.sub-hero h1 {
+  font-size: 2rem;
+  line-height: 1.35;
+  margin-bottom: 10px;
+}
+
+.lead {
+  font-size: 0.98rem;
+  opacity: 0.92;
+}
+
+/* カード共通 */
+.card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 32px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 12px;
+}
+
+.card h2 {
+  font-size: 1.35rem;
+  color: var(--primary);
+  border-left: 5px solid var(--accent);
+  padding-left: 12px;
+  margin-bottom: 20px;
+}
+
+.section-header h2 {
+  margin-bottom: 0;
+}
+
+.more-link {
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.more-link:hover {
+  text-decoration: underline;
+}
+
+/* 数字で見る特徴 */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.stat-box {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+  text-align: center;
+}
+
+.stat-num {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+
+.stat-label {
+  font-size: 0.88rem;
+  color: var(--muted);
+  font-weight: bold;
+}
+
+/* クリック可能なリンクカード共通 */
+.link-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-decoration: none;
+  color: inherit;
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.link-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(15, 76, 129, 0.12);
+  border-color: var(--accent);
+  background: #ffffff;
+}
+
+.card-arrow {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: var(--accent);
+}
+
+/* 学部グリッド */
+.faculties-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.badge {
+  display: inline-block;
+  background: #e0f2fe;
+  color: var(--primary);
+  font-size: 0.82rem;
+  font-weight: bold;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+  width: fit-content;
+}
+
+.faculty-item h3 {
+  font-size: 1.05rem;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.faculty-item p {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* 特徴リンク一覧 */
+.feature-links {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.feature-link-item strong {
+  display: block;
+  font-size: 1.08rem;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+
+.feature-link-item p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* 詳細ページ用ボックス */
+.detail-box {
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-top: 18px;
+  border: 1px solid var(--border);
+}
+
+.detail-box h3 {
+  font-size: 1rem;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.detail-box ul {
+  padding-left: 20px;
+}
+
+.detail-box li {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.detail-box li:last-child {
+  margin-bottom: 0;
+}
+
+/* キャンパス3拠点グリッド */
+.campus-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.campus-card {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.campus-card h3 {
+  font-size: 1.1rem;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+
+.campus-dept {
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.campus-card p:last-child {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* 下部ナビゲーションボタン */
+.bottom-nav {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 32px 0 12px;
+  flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-outline {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: opacity 0.2s;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.btn-outline {
+  background: #ffffff;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+}
+
+.btn-primary:hover,
+.btn-outline:hover {
+  opacity: 0.85;
+}
+
+/* フッター */
+footer {
+  text-align: center;
+  padding: 28px 20px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
